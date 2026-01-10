@@ -1,0 +1,14 @@
+# Binaries
+/backend/bin/
+/backend/docuchat
+
+# OS Specific
+.DS_Store
+thumbs.db
+
+# Go
+/backend/vendor/
+
+# Environment Variables
+.env
+.env.local
